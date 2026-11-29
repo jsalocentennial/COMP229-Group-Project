@@ -20,18 +20,18 @@ const Home = () => {
                     <li className="listheader">Fully customizable character creator</li>
                     <li className="listitem">Choose between 3 different classes</li>
                     <li className="sublist">Fighter</li>
-                    <img className="class-icon" src="src/assets/fighter_icon.png" alt="Fighter" />
+                    <img className="class-icon" src="/fighter_icon.png" alt="Fighter" />
                     <li className="sublist">Mage</li>
-                    <img className="class-icon" src="src/assets/mage_icon.png" alt="Mage" />
+                    <img className="class-icon" src="/mage_icon.png" alt="Mage" />
                     <li className="sublist">Theif</li>
-                    <img className="class-icon" src="src/assets/thief_icon.png" alt="Theif" />
+                    <img className="class-icon" src="/thief_icon.png" alt="Theif" />
                     <li className="listitem">Choose between 3 different races</li>
                     <li className="sublist">Human</li>
-                    <img className="race-icon" src="src/assets/human.png" alt="Human" />
+                    <img className="race-icon" src="/human.png" alt="Human" />
                     <li className="sublist">Elf</li> 
-                    <img className="race-icon" src="src/assets/elf.png" alt="Elf" />
+                    <img className="race-icon" src="/elf.png" alt="Elf" />
                     <li className="sublist">Orc</li>
-                    <img className="race-icon" src="src/assets/orc.png" alt="Orc" />
+                    <img className="race-icon" src="/orc.png" alt="Orc" />
                     <li className="listitem">Customizable experience and level system</li>
                     <li className="listitem">View or modify characters at will</li>
                     <li className="listitem">Delete characters you don't like</li>
