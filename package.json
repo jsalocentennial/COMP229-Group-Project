@@ -1,0 +1,16 @@
+{
+    "name": "Group-Project-Server",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "npm run build && concurrently \"npm run dev:server\" \"npm run dev:client:build\"",
+        "dev:server": "npm --prefix server run dev",
+        "dev:client": "npm --prefix client run dev",
+        "dev:client:build": "npm --prefix client run build:watch",
+        "build": "npm --prefix client run build",
+        "start": "npm --prefix server start"
+    },
+    "dependencies": {
+        "concurrently": "^10.0.7"
+    }
+}

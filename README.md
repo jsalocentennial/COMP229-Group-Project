@@ -7,8 +7,8 @@ Navigate in terminal to client directory and run (npm install)
 
 Configure .env file
 
-MONGO_URI=mongodb://localhost:27017/group-project
-JWT_SECRET=MY_SUPER_SECRET_KEY
+NEW START SEQUENCE NOVEMBER 29 2026**
 
-npm run dev | under server directory -- COMP229-Group-Project\server>
-npm run dev | under client directory -- COMP229-Group-Project\client>
+From the project root, run `npm run dev`. The client is built and watched while the
+Express server serves the app and API on `http://localhost:3000`. Frontend edits are
+rebuilt automatically; no separate Vite server on port 5176 is started.
