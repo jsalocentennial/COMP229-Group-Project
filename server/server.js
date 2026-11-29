@@ -5,6 +5,11 @@ dotenv.config();
 import authorizationMiddleware from './middlewares/auth.js';
 
 import express from 'express';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
 import homeRoutes from './routes/home-routes.js';
 import leaderboardRoutes from './routes/leader-board-routes.js';
 import gameGuideRoutes from './routes/game-guide-routes.js';
@@ -24,16 +29,24 @@ connecton.once("open", () => {
 
 
 const app = express();
-
 app.use(express.json());
 
-app.use('/', homeRoutes);
-app.use('/leader-board', leaderboardRoutes);
-app.use('/game-guide', gameGuideRoutes);
-app.use('/faq',faqRoutes);
-app.use('/challenge-creater', authorizationMiddleware, challengeRoutes);
-app.use('/user', userRoutes);
-app.use('/characterSheet', authorizationMiddleware, characterSheetRoutes);               //Middleware to prevent users without account from creating a character
+app.use(express.static(path.join(__dirname, '../client/dist')));
+
+app.use('/api', homeRoutes);
+app.use('/api/leader-board', leaderboardRoutes);
+app.use('/api/game-guide', gameGuideRoutes);
+app.use('/api/faq', faqRoutes);
+app.use('/api/challenge-creater', authorizationMiddleware, challengeRoutes);
+app.use('/api/user', userRoutes);
+app.use('/api/characterSheet', authorizationMiddleware, characterSheetRoutes);
+
+app.use('/api', (req, res) => {
+    res.status(404).send('404 Not Found');
+});
+app.get('/{*path}', (req, res) => {
+    res.sendFile(path.join(__dirname, '../client/dist/index.html'));
+});
 app.listen(3000);
 
 console.log('Server is running on http://localhost:3000');

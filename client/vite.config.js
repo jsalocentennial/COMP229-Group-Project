@@ -16,14 +16,10 @@ export default defineConfig({
             "/api": {
                 target: "http://localhost:3000",
                 changeOrigin:true,
-                rewrite: (path) => path.replace(/^\/api/, ""),
             },
         },
     },
     build: {
         manifest: true,
-        rollupOptions: {
-            input: "./src/main.jsx",
-        },
     },
 });
