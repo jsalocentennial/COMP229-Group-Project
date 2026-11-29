@@ -7,5 +7,6 @@ Navigate in terminal to client directory and run (npm install)
 
 Configure .env file
 
-npm run dev | under server directory -- COMP229-Group-Project\server>
-npm run dev | under client directory -- COMP229-Group-Project\client>
+NEW START SEQUENCE NOVEMBER 29 2026**
+
+From Root: NPM RUN DEV
