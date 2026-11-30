@@ -44,17 +44,37 @@ export const createUser = async (req, res) => {
     }
 }
 
-export const updateUser = async (req, res) => {
+export const updateUser = async (req, res) => {                               //
     try {
-        const updatedUser = await userModel.findByIdAndUpdate(req.params.id, req.body, { new: true });
-        if (!updatedUser) {                                                                                         
-            return res.status(404).json({ message: 'User not found' });
+        const { username, email } = req.body;
+
+        const updatedUser = await userModel.findByIdAndUpdate(
+            req.params.id,
+            { username, email },
+            { new: true, runValidators: true }
+        ).select('-password');
+
+        if (!updatedUser) {
+            return res.status(404).json({
+                message: 'User not found'
+            });
         }
+
         res.status(200).json(updatedUser);
+
     } catch (error) {
-        res.status(500).json({ message: error.message });
+        if (error.name === 'ValidationError' ||
+            error.name === 'CastError') {
+            return res.status(400).json({
+                message: error.message
+            });
+        }
+
+        res.status(500).json({
+            message: 'Unable to update user.'
+        });
     }
-}
+};
 
 export const deleteUser = async (req, res) => {
     try {
