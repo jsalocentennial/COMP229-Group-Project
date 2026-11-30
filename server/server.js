@@ -31,7 +31,7 @@ connecton.once("open", () => {
 const app = express();
 app.use(express.json());
 
-app.use(express.static(path.join(__dirname, '../client/public')));
+app.use(express.static(path.join(__dirname, '../client/dist')));
 
 app.use('/api', homeRoutes);
 app.use('/api/leader-board', leaderboardRoutes);
