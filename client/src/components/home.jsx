@@ -20,11 +20,11 @@ const Home = () => {
                     <li className="listheader">Fully customizable character creator</li>
                     <li className="listitem">Choose between 3 different classes</li>
                     <li className="sublist">Fighter</li>
-                    <img className="class-icon" src="/fighter_icon.png" alt="Fighter" />
+                    <img className="class-icon" src="/Fighter_icon.png" alt="Fighter" />
                     <li className="sublist">Mage</li>
-                    <img className="class-icon" src="/mage_icon.png" alt="Mage" />
+                    <img className="class-icon" src="/Mage_icon.png" alt="Mage" />
                     <li className="sublist">Theif</li>
-                    <img className="class-icon" src="/thief_icon.png" alt="Theif" />
+                    <img className="class-icon" src="/Thief_icon.png" alt="Theif" />
                     <li className="listitem">Choose between 3 different races</li>
                     <li className="sublist">Human</li>
                     <img className="race-icon" src="/human.png" alt="Human" />
