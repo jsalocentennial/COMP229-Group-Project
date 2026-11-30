@@ -3,7 +3,7 @@ import "../style/game-guide.css";
 
 const GameGuide = () => {
   return (
-    <>
+    <main className="game-guide">
       <div className="game-guide-container">
         <h2 className="layout-title">Game Guide</h2>
       </div>
@@ -97,7 +97,7 @@ const GameGuide = () => {
           <a href="/faq">FAQ</a>!
         </p>
       </div>
-    </>
+    </main>
   );
 };
 
