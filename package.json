@@ -8,7 +8,8 @@
         "dev:client": "npm --prefix client run dev",
         "dev:client:build": "npm --prefix client run build:watch",
         "build": "npm --prefix client run build",
-        "start": "npm --prefix server start"
+        "start": "npm --prefix server start",
+        "seed:admin": "cd server && node scripts/seed-admin.js"
     },
     "dependencies": {
         "concurrently": "^10.0.7"
