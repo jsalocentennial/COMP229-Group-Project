@@ -1,44 +1,47 @@
-import mongoose from 'mongoose';
-import bcrypt from 'bcrypt';
+import mongoose from "mongoose";
+import bcrypt from "bcrypt";
 
-const userSchema = new mongoose.Schema({
+const userSchema = new mongoose.Schema(
+  {
     username: {
-        type: String,
-        trim: true,
-        required: 'Username is required',
-        unique: true
+      type: String,
+      trim: true,
+      required: "Username is required",
+      unique: true,
     },
     email: {
-        type: String,
-        trim: true,
-        unique: true,
-        match: [/.+@.+\..+/, 'Please fill a valid email address'],
-        required: 'Email is required'
+      type: String,
+      trim: true,
+      unique: true,
+      match: [/.+@.+\..+/, "Please fill a valid email address"],
+      required: "Email is required",
     },
     role: {
-        type: String,
-        enum: ['user', 'admin'],
-        default: 'user'
+      type: String,
+      enum: ["user", "admin"],
+      default: "user",
     },
     password: {
-        type: String,
-        required: 'Password is required'
-    }
-}, {
+      type: String,
+      required: "Password is required",
+    },
+  },
+  {
     timestamps: {
-        createdAt: 'created',
-        updatedAt: 'updated'
-    }
+      createdAt: "created",
+      updatedAt: "updated",
+    },
+  },
+);
+
+userSchema.pre("save", async function () {
+  if (this.isModified("password")) {
+    this.password = await bcrypt.hash(this.password, 10);
+  }
 });
 
-userSchema.pre('save', async function() {
-    if (this.isModified('password')) {
-        this.password = await bcrypt.hash(this.password, 10);
-    }
-});
-
-userSchema.methods.comparePassword = async function(password) {
-    return await bcrypt.compare(password, this.password);
+userSchema.methods.comparePassword = async function (password) {
+  return await bcrypt.compare(password, this.password);
 };
 
-export default mongoose.model('User', userSchema);
+export default mongoose.model("User", userSchema);
