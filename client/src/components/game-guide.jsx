@@ -19,45 +19,45 @@ const GameGuide = () => {
           Head on over to the <a href="/character-sheet">Character Sheet</a> page to create your character. You'll be met with a whole list of options
           as shown:
         </p>
-        <img src="/Character_sheet_options.png" alt="Character Sheet Options"></img>
+        <img src="/Character_sheet_options.webp" alt="Character Sheet Options"></img>
         <p>Lets walk through what each of these option do:</p>
         <ul className="features">
           <li>
-            <img src="/Character_sheet_name.png" alt="Name Option" />
+            <img src="/Character_sheet_name.webp" alt="Name Option" />
             <p>
               <b>Name:</b> This setting determines the name of your character. For this example, we'll call our new hero <i>David</i>.
             </p>
           </li>
           <li>
-            <img src="/Character_sheet_class.png" alt="Class Option" />
+            <img src="/Character_sheet_class.webp" alt="Class Option" />
             <p>
               <b>Class:</b> This setting determines your character's class, for now, you can choose from three classes: Fighter, Mage, and Thief.
               David has been obsessed with spellbooks and the magical arts since he was a young boy, therefore, he has chosen to become a Mage.
             </p>
           </li>
           <li>
-            <img src="/Character_sheet_race.png" alt="Race Option" />
+            <img src="/Character_sheet_race.webp" alt="Race Option" />
             <p>
               <b>Race:</b> This setting determines your character's race, for now, you can choose from three races: Human, Elf, and Orc. David was
               born in the elven forest, lucky for him, this makes him adept at mana manipulation.
             </p>
           </li>
           <li>
-            <img src="/Character_sheet_experience.png" alt="Experience Option" />
+            <img src="/Character_sheet_experience.webp" alt="Experience Option" />
             <p>
               <b>Experience:</b> This setting determines your character's experience level, maxing out at 1000. David accumulated a fair bit of
               experience in his last adventure, netting him 236 experience points.
             </p>
           </li>
           <li>
-            <img src="/Character_sheet_level.png" alt="Level Option" />
+            <img src="/Character_sheet_level.webp" alt="Level Option" />
             <p>
               <b>Level:</b> This setting determines your character's level, maxing out at 100. David is a seasoned adventurer, currently sitting at
               level 24, he hopes to reach level 30 within the next year or two.
             </p>
           </li>
           <li>
-            <img src="/Character_sheet_create.png" alt="Create Character Option" />
+            <img src="/Character_sheet_create.webp" alt="Create Character Option" />
             <p>
               <b>Create character and Preview:</b> Once you've filled out all the necessary information, you can create your character and preview
               their stats and attributes.
@@ -65,26 +65,26 @@ const GameGuide = () => {
           </li>
         </ul>
         <p>Say hello to David!</p>
-        <img src="/David.png" alt="David"></img>
+        <img src="/David.webp" alt="David"></img>
         <h3>Modifying your Characters:</h3>
-        <img src="/Character_sheet_modify.png" alt="Modifying Characters"></img>
+        <img src="/Character_sheet_modify.webp" alt="Modifying Characters"></img>
         <p>Once you've created your character, you can modify their stats and attributes at any time.</p>
         <ul>
           <li>
-            <img src="/Character_sheet_view.png" alt="View Character" />
+            <img src="/Character_sheet_view.webp" alt="View Character" />
             <p>
               <b>View:</b> Displays the character in the bottom panel. Say hello to Riley, David's mentor and our example for this section.
             </p>
           </li>
           <li>
-            <img src="/Character_sheet_edit.png" alt="Edit Character" />
+            <img src="/Character_sheet_edit.webp" alt="Edit Character" />
             <p>
               <b>Edit:</b> Allows you to modify the character's stats and attributes, hit <b>Save changes</b> for them to take affect. Riley recently
               defeated a three headed hydra netting him enough exp to hit level 60!
             </p>
           </li>
           <li>
-            <img src="/Character_sheet_delete.png" alt="Delete Character" />
+            <img src="/Character_sheet_delete.webp" alt="Delete Character" />
             <p>
               <b>Delete:</b> Removes the character from your roster. Riley was a great hero, but unfortunately, he met his end in a valiant battle,
               rest in piece.
