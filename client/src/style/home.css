@@ -10,13 +10,19 @@
     color: #fefefe;
 }
 
+
+.logo {
+    height: 100px;
+    width: auto;
+}
+
 /* Header 3 Layout title */
 h3.layout-title {
     font-size: 28px;
 }
 
 /*Header*/
-.home-container h2 {
+h2 {
     font-size: 30px;
     font-weight: bold;
     color: #fefefe;
