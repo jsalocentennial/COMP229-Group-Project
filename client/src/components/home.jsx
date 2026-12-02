@@ -11,9 +11,8 @@ const Home = () => {
 
     return (
         <>
-            <div className="header-container">
-                <img className="logo" src="/The_Mernchants_Alt.png" alt="Logo" />
-                <h2 className="layout-title">Welcome to The Mernchants Game Site!</h2>
+            <div className="home-container">
+                <h2 className="layout-title">Welcome to the Team 2 Game Site!</h2>
             </div>
             <div className="home-container">
                 <h3 className="layout-title">Features:</h3>
