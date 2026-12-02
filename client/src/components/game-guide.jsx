@@ -23,45 +23,45 @@ const GameGuide = () => {
         <p>Lets walk through what each of these option do:</p>
         <ul className="features">
           <li>
-            <img src="/Character_sheet_name.webp" alt="Name Option" />
             <p>
               <b>Name:</b> This setting determines the name of your character. For this example, we'll call our new hero <i>David</i>.
             </p>
+            <img src="/Character_sheet_name.webp" alt="Name Option" />
           </li>
           <li>
-            <img src="/Character_sheet_class.webp" alt="Class Option" />
             <p>
               <b>Class:</b> This setting determines your character's class, for now, you can choose from three classes: Fighter, Mage, and Thief.
               David has been obsessed with spellbooks and the magical arts since he was a young boy, therefore, he has chosen to become a Mage.
             </p>
+            <img src="/Character_sheet_class.webp" alt="Class Option" />
           </li>
           <li>
-            <img src="/Character_sheet_race.webp" alt="Race Option" />
             <p>
               <b>Race:</b> This setting determines your character's race, for now, you can choose from three races: Human, Elf, and Orc. David was
               born in the elven forest, lucky for him, this makes him adept at mana manipulation.
             </p>
+            <img src="/Character_sheet_race.webp" alt="Race Option" />
           </li>
           <li>
-            <img src="/Character_sheet_experience.webp" alt="Experience Option" />
             <p>
               <b>Experience:</b> This setting determines your character's experience level, maxing out at 1000. David accumulated a fair bit of
               experience in his last adventure, netting him 236 experience points.
             </p>
+            <img src="/Character_sheet_experience.webp" alt="Experience Option" />
           </li>
           <li>
-            <img src="/Character_sheet_level.webp" alt="Level Option" />
             <p>
               <b>Level:</b> This setting determines your character's level, maxing out at 100. David is a seasoned adventurer, currently sitting at
               level 24, he hopes to reach level 30 within the next year or two.
             </p>
+            <img src="/Character_sheet_level.webp" alt="Level Option" />
           </li>
           <li>
-            <img src="/Character_sheet_create.webp" alt="Create Character Option" />
             <p>
               <b>Create character and Preview:</b> Once you've filled out all the necessary information, you can create your character and preview
               their stats and attributes.
             </p>
+            <img src="/Character_sheet_create.webp" alt="Create Character Option" />
           </li>
         </ul>
         <p>Say hello to David!</p>
@@ -71,24 +71,24 @@ const GameGuide = () => {
         <p>Once you've created your character, you can modify their stats and attributes at any time.</p>
         <ul>
           <li>
-            <img src="/Character_sheet_view.webp" alt="View Character" />
             <p>
               <b>View:</b> Displays the character in the bottom panel. Say hello to Riley, David's mentor and our example for this section.
             </p>
+            <img src="/Character_sheet_view.webp" alt="View Character" />
           </li>
           <li>
-            <img src="/Character_sheet_edit.webp" alt="Edit Character" />
             <p>
               <b>Edit:</b> Allows you to modify the character's stats and attributes, hit <b>Save changes</b> for them to take affect. Riley recently
               defeated a three headed hydra netting him enough exp to hit level 60!
             </p>
+            <img src="/Character_sheet_edit.webp" alt="Edit Character" />
           </li>
           <li>
-            <img src="/Character_sheet_delete.webp" alt="Delete Character" />
             <p>
               <b>Delete:</b> Removes the character from your roster. Riley was a great hero, but unfortunately, he met his end in a valiant battle,
-              rest in piece.
+              rest in peace.
             </p>
+            <img src="/Character_sheet_delete.webp" alt="Delete Character" />
           </li>
         </ul>
         <h3>Conclusion:</h3>

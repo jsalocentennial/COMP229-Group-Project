@@ -1,64 +1,68 @@
 .game-guide-container {
-    text-align: center;
-    margin: 20px auto;
-    padding: 40px 20px;
-    max-width: 800px;
-    background-color: #292929;
-    border-radius: 12px;
-    border-bottom: 3px solid #6bff95;
-    color: #fefefe;
+  text-align: center;
+  margin: 20px auto;
+  padding: 40px 20px;
+  max-width: 800px;
+  background-color: #292929;
+  border-radius: 12px;
+  border-bottom: 3px solid #6bff95;
+  color: #fefefe;
 }
 
 .game-guide-container h2 {
-    font-size: 30px;
-    font-weight: bold;
-    color: #fefefe;
-    margin: 0;
+  font-size: 30px;
+  font-weight: bold;
+  color: #fefefe;
+  margin: 0;
 }
 
+.game-guide-container li p {
+  text-align: left;
+  margin-top: 0;
+}
 
 .game-guide-container {
-    text-align: center;
-    margin: 20px auto;
-    padding: 40px 20px;
-    max-width: 800px;
-    width: 100%;
-    box-sizing: border-box;
-    background-color: #292929;
-    border-radius: 12px;
-    border-bottom: 3px solid #6bff95;
-    color: #fefefe;
+  text-align: center;
+  margin: 20px auto;
+  padding: 40px 20px;
+  max-width: 800px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #292929;
+  border-radius: 12px;
+  border-bottom: 3px solid #6bff95;
+  color: #fefefe;
 }
 
 .game-guide-container h2 {
-    font-size: 30px;
-    font-weight: bold;
-    color: #fefefe;
-    margin: 0;
+  font-size: 30px;
+  font-weight: bold;
+  color: #fefefe;
+  margin: 0;
 }
 
 /* Images */
 .game-guide-container img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    margin: 15px auto;
-    object-fit: contain;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  object-fit: contain;
 }
 
 /* Mobile Adjustments */
 @media (max-width: 600px) {
-    .game-guide-container {
-        padding: 20px 12px;
-        margin: 15px auto;
-    }
+  .game-guide-container {
+    padding: 20px 12px;
+    margin: 15px auto;
+  }
 
-    .game-guide-container h2 {
-        font-size: 24px;
-    }
+  .game-guide-container h2 {
+    font-size: 24px;
+  }
 
-    .game-guide-container img {
-        width: 100%;
-        max-width: 100%;
-    }
+  .game-guide-container img {
+    width: 100%;
+    max-width: 100%;
+  }
 }
