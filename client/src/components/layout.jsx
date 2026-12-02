@@ -8,7 +8,7 @@ const Layout = ({ token, onSignOut }) => {
 
   return (
     <div className="layout">
-      <h1 className="layout-title">TEAM 2 GAME SITE</h1>
+      <h1 className="layout-title">THE MERNCHANTS</h1>
       <nav className="navbar">
         <Link className="navbar-link" to="/">
           Home
