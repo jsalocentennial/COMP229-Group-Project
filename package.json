@@ -12,6 +12,9 @@
         "seed:admin": "cd server && node scripts/seed-admin.js"
     },
     "dependencies": {
-        "concurrently": "^10.0.7"
+        "and": "^0.0.3",
+        "client": "^0.0.1",
+        "concurrently": "^10.0.7",
+        "server": "^1.0.42"
     }
 }
