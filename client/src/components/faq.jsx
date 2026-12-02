@@ -28,6 +28,10 @@ const FAQ = () => {
                     <h3 className="layout-subtitle">What if my friends' characters are better than my characters?</h3>
                     <p>If you play more and advance, you can become even stronger than your friend.</p>
                 </div>
+                <div className="question">
+                    <h3 className="layout-subtitle">What does a mage do?</h3>
+                    <p>A mage specializes uses in one of the following arcane, frost and fire magic to obliterate their enemies or conjure mana biscuits.</p>
+                </div>
             </div>
         </div>
     );
